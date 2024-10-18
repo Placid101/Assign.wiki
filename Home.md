@@ -1,5 +1,5 @@
-# Public Health Awareness
-Word is a word-processing application used to write any type of document on any platform, mobile, or desktop. You can integrate Word with third-party extensions, depending on your needs.
+# Ocimum gratissimum
+Commonly known as scent leaf or clove basil, is a widely used medicinal plant in Nigeria. Its traditional applications have prompted extensive research into its bioactive compounds and potential therapeutic properties.
 
 
 <div align="left">
@@ -16,3 +16,7 @@ Trader | Eke-Awka | First market | Nkwo Amaenyi
 A | 3 Ascaris lumbricoides | 3 Ascaris lumbricoides | 3 Ascaris lumbricoides 
 B | 1 Toxoplasma spp | 1 Ascaris lumbricoides | 2 Ascaris lumbricoides 
 C | 3 Ascaris lumbricoides | 1 Entamoeba hystolitica | 2 Almeria
+
+
+# Email Link
+[johnmogbana9@gmail.com](malit0:johnmogbana9@gmail.com)
