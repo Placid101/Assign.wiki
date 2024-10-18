@@ -2,11 +2,11 @@
 Commonly known as scent leaf or clove basil, is a widely used medicinal plant in Nigeria. Its traditional applications have prompted extensive research into its bioactive compounds and potential therapeutic properties.
 
 
-<div align="left">
+<div align="left"> 
         <a href="https://youtu.be/mdAhwxUt5SY?si=dZ_EtSnYq4vyCoxq">
 		 <img src="https://img.youtu.be/vi/dZ_EtSnYq4vyCoxq/o.jpg" style="width:100%;">
 	</a>
-</div>
+</div> 
 
 
 
@@ -21,4 +21,8 @@ C | 3 Ascaris lumbricoides | 1 Entamoeba hystolitica | 2 Almeria
 # Email Link
 [johnmogbana9@gmail.com](malit0:johnmogbana9@gmail.com)
 
+# An image of Ocimum gratissimum
 ![An image of Ocimum gratissimum](https://github.com/Placid101/Assign/blob/main/Ocimum%20gratissimum.jpg)
+
+# Website link
+[www.headlinebeat.ng](malit0:www.headlinebeat.ng)
