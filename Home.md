@@ -20,3 +20,5 @@ C | 3 Ascaris lumbricoides | 1 Entamoeba hystolitica | 2 Almeria
 
 # Email Link
 [johnmogbana9@gmail.com](malit0:johnmogbana9@gmail.com)
+
+![An image of Ocimum gratissimum](https://github.com/Placid101/Assign/blob/main/Ocimum%20gratissimum.jpg)
