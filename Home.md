@@ -13,3 +13,6 @@ Word is a word-processing application used to write any type of document on any 
 # Abundace Table
 Trader | Eke-Awka | First market | Nkwo Amaenyi
 --- | --- | --- | ---
+A | 3 Ascaris lumbricoides | 3 Ascaris lumbricoides | 3 Ascaris lumbricoides 
+B | 1 Toxoplasma spp | 1 Ascaris lumbricoides | 2 Ascaris lumbricoides 
+C | 3 Ascaris lumbricoides | 1 Entamoeba hystolitica | 2 Almeria
