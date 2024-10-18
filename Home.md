@@ -1,3 +1,12 @@
+# # Table of Contents
+1. [Ocimum gratissimum](#Ocimum-gratissimum)
+2. [Abundace Table](#Abundace-Table)
+3. [Email Link](#Email-Link)
+
+
+
+
+
 # Ocimum gratissimum
 Commonly known as scent leaf or clove basil, is a widely used medicinal plant in Nigeria. Its traditional applications have prompted extensive research into its bioactive compounds and potential therapeutic properties.
 
